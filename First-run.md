@@ -8,6 +8,4 @@ When first run, AsgredLists generates two important files in your home directory
 * **asgredLists.properties**: it contains the list of properties necessary to run the data reduction properly.
 Both of these files are very important, therefore you shall not delete neither of them. If you delete one of both of them by accident, don't worry: they'll be recreated when AsgredLists is launched.
 
-You're not supposed to manually modify them nor you're supposed to need to. Every change is done within the program.
-
-However, We will show you how to modify the `standard.list` in the Tweak page.
+You're not supposed to manually modify them nor you're supposed to need to. Every due change is managed within the program. However, We will show you how to modify the `standard.list` in the Tweak page.
