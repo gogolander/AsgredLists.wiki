@@ -6,7 +6,7 @@ If the execution is handled by AsgredLists, the program will take care of all th
 
 The program will **not** do _intelligent_ things, as identify lines in the lamps, decide if accept an interpolation with a `rms` higher than the threshold anyway or reject it and re-identify the lines, extract the monodimensional spectrum, and so on.
  
-The PyRAF session in the `Execution` tab is not emulated: it is real, it is running and it is actually at your disposal, so you can work with PyRAF within AsgredLists as usual.
+The PyRAF session in the `Execution` tab is not emulated: it is real, it is running and it is actually at your disposal, so you can use PyRAF within AsgredLists as usual.
 
 ## Why PyRAF
 
