@@ -57,13 +57,3 @@ When the program has done, it will show a window listing all the files generated
 Moreover: you can open and modify the script(s) with gEdit clicking on `View script(s)`; you can generate a TODO list to help yourself during the reduction; **run the reduction script(s)** clicking on `Run script(s)`.
 
 If you click `Run script(s)`, the generated script(s) will be executed using the running instance of PyRAF shown in the tab `Execution`.
-
-## Execution
-
-The script(s) can be executed outside of AsgredLists: you can launch these scripts using PyRAF directly.
-
-If the execution is handled by AsgredLists, the program will take care of all the automatic parts of the reduction, the _stupid_ parts, if you will. Let's explain this considering how the `wlcal` task: the program will check if DS9 is running and launching it if it was closed, check the `rms` of interpolations and accept those interpolations whose `rms` is below the threshold set by the user in the `Advanced Options for PyRAF tasks`, combine monodimensional spectra, and so on.
-
-The program will **not** do _intelligent_ things, as identify lines in the lamps, decide if accept an interpolation with a `rms` higher than the threshold anyway or reject it and re-identify the lines, extract the monodimensional spectrum, and so on.
- 
-The PyRAF session in the `Execution` tab is actually at your disposal, so you can work with PyRAF within AsgredLists as usual.
