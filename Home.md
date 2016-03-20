@@ -63,7 +63,7 @@ sudo apt-get install maven
 ```
 Then open a terminal in the source folder and run the following command to launch the compilation:
 ```sh
-mvn clean install prepare-package package
+mvn clean license:format install prepare-package package
 ```
 If the compilation ends successfully, you will find the executable file ```AsgredLists.jar``` in the subfolder
 ```
