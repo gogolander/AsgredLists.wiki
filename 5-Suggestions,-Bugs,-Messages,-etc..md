@@ -1,1 +1,0 @@
-If you have any doubt, want to give suggestions, found a bug in the program, or anything else, go to https://github.com/gogolander/AsgredLists/issues/new and open a new Issue: we will reply as soon as possible.
